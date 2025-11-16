@@ -1,0 +1,14 @@
+[2025-11-16T15:25:28.987Z] [ERROR] Error getting statistics from game backend AggregateError: Error
+    at AxiosError.from (C:\Users\Андрей\Desktop\project dotclicker+admin page\admin_page_backend\node_modules\axios\dist\node\axios.cjs:914:14)
+    at RedirectableRequest.handleRequestError (C:\Users\Андрей\Desktop\project dotclicker+admin page\admin_page_backend\node_modules\axios\dist\node\axios.cjs:3515:25)
+    at RedirectableRequest.emit (node:events:519:28)
+    at eventHandlers.<computed> (C:\Users\Андрей\Desktop\project dotclicker+admin page\admin_page_backend\node_modules\follow-redirects\index.js:49:24)
+    at ClientRequest.emit (node:events:519:28)
+    at emitErrorEvent (node:_http_client:105:11)
+    at Socket.socketErrorListener (node:_http_client:518:5)
+    at Socket.emit (node:events:519:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at Axios.request (C:\Users\Андрей\Desktop\project dotclicker+admin page\admin_page_backend\node_modules\axios\dist\node\axios.cjs:4731:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async C:\Users\Андрей\Desktop\project dotclicker+admin page\admin_page_backend\index.js:176:22

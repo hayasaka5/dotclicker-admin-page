@@ -1,0 +1,189 @@
+@use 'variables';
+
+.container {
+  padding: 2rem;
+  min-height: 100vh;
+  background-color: variables.$black;
+  color: variables.$white;
+  font-family: variables.$defaultFont;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.headerLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.backLink {
+  color: variables.$white;
+  font-size: 0.9rem;
+  text-decoration: underline;
+  transition: color 0.3s;
+
+  &:hover {
+    color: variables.$red;
+  }
+}
+
+.title {
+  font-family: variables.$coolFont;
+  color: variables.$red;
+  font-size: 1.5rem;
+}
+
+.addButton {
+  padding: 0.75rem 1.5rem;
+  background-color: variables.$red;
+  color: variables.$black;
+  border-radius: 8px;
+  font-family: variables.$coolFont;
+  font-weight: 600;
+  transition: all 0.3s;
+
+  &:hover {
+    background-color: variables.$black;
+    color: variables.$red;
+    border: 2px solid variables.$red;
+  }
+}
+
+.form {
+  background-color: rgba(217, 217, 217, 0.1);
+  padding: 1.5rem;
+  border-radius: 12px;
+  border: 2px solid variables.$red;
+  margin-bottom: 2rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr auto;
+  gap: 1rem;
+  align-items: end;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+
+  label {
+    color: variables.$white;
+    font-size: 0.9rem;
+  }
+
+  input,
+  select {
+    padding: 0.75rem;
+    border-radius: 8px;
+    background-color: rgba(217, 217, 217, 0.1);
+    border: 1px solid variables.$white;
+    color: variables.$white;
+    font-size: 1rem;
+
+    &:focus {
+      border-color: variables.$red;
+    }
+  }
+}
+
+.submitButton {
+  padding: 0.75rem 1.5rem;
+  background-color: variables.$red;
+  color: variables.$black;
+  border-radius: 8px;
+  font-family: variables.$coolFont;
+  font-weight: 600;
+  transition: all 0.3s;
+  height: fit-content;
+
+  &:hover {
+    background-color: variables.$black;
+    color: variables.$red;
+    border: 2px solid variables.$red;
+  }
+}
+
+.table {
+  background-color: rgba(217, 217, 217, 0.1);
+  border-radius: 12px;
+  border: 2px solid variables.$red;
+  overflow: hidden;
+}
+
+.headerRow {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 1rem;
+  padding: 1rem;
+  background-color: rgba(205, 53, 53, 0.2);
+  font-weight: 600;
+  font-family: variables.$coolFont;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 1rem;
+  padding: 1rem;
+  border-top: 1px solid rgba(217, 217, 217, 0.1);
+  transition: background-color 0.3s;
+
+  &:hover {
+    background-color: rgba(217, 217, 217, 0.05);
+  }
+}
+
+.cell {
+  display: flex;
+  align-items: center;
+}
+
+.superAdmin {
+  padding: 0.25rem 0.75rem;
+  background-color: variables.$red;
+  color: variables.$black;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.admin {
+  padding: 0.25rem 0.75rem;
+  background-color: variables.$white;
+  color: variables.$black;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.deleteButton {
+  padding: 0.5rem 1rem;
+  background-color: transparent;
+  color: variables.$red;
+  border: 1px solid variables.$red;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  transition: all 0.3s;
+
+  &:hover {
+    background-color: variables.$red;
+    color: variables.$black;
+  }
+}
+
+.error,
+.loading {
+  text-align: center;
+  padding: 2rem;
+  color: variables.$red;
+}
+
+.loading {
+  color: variables.$white;
+}
+

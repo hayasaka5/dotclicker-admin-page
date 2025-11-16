@@ -1,0 +1,23 @@
+@use '../variables';
+
+.charts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 2rem;
+}
+
+.chartCard {
+  background-color: rgba(217, 217, 217, 0.1);
+  padding: 1.5rem;
+  border-radius: 12px;
+  border: 2px solid variables.$red;
+}
+
+.chartTitle {
+  font-family: variables.$coolFont;
+  color: variables.$red;
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+

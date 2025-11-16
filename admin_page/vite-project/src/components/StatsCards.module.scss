@@ -1,0 +1,33 @@
+@use '../variables';
+
+.statsCards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background-color: rgba(217, 217, 217, 0.1);
+  padding: 1.5rem;
+  border-radius: 12px;
+  border: 2px solid;
+  transition: transform 0.3s;
+
+  &:hover {
+    transform: translateY(-5px);
+  }
+}
+
+.title {
+  font-size: 0.9rem;
+  color: variables.$white;
+  margin-bottom: 0.5rem;
+  font-family: variables.$defaultFont;
+}
+
+.value {
+  font-size: 2rem;
+  font-weight: 700;
+  font-family: variables.$coolFont;
+}
+

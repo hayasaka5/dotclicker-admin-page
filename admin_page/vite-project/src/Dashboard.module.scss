@@ -1,0 +1,126 @@
+@use 'variables';
+
+.dashboard {
+  min-height: 100vh;
+  background-color: variables.$black;
+  color: variables.$white;
+  font-family: variables.$defaultFont;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 2rem;
+  border-bottom: 2px solid variables.$red;
+  background-color: rgba(205, 53, 53, 0.1);
+}
+
+.logo {
+  font-family: variables.$coolFont;
+  color: variables.$red;
+  font-size: 1.5rem;
+}
+
+.userInfo {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.adminLink {
+  padding: 0.5rem 1rem;
+  background-color: transparent;
+  color: variables.$white;
+  border: 1px solid variables.$white;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  transition: all 0.3s;
+
+  &:hover {
+    background-color: variables.$white;
+    color: variables.$black;
+  }
+}
+
+.refreshButton {
+  padding: 0.5rem 1rem;
+  background-color: transparent;
+  color: variables.$white;
+  border: 1px solid variables.$white;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  transition: all 0.3s;
+
+  &:hover:not(:disabled) {
+    background-color: variables.$white;
+    color: variables.$black;
+  }
+
+  &:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+}
+
+.userEmail {
+  color: variables.$white;
+  font-size: 0.9rem;
+}
+
+.userRole {
+  padding: 0.25rem 0.75rem;
+  background-color: variables.$red;
+  color: variables.$black;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.logoutButton {
+  padding: 0.5rem 1rem;
+  background-color: transparent;
+  color: variables.$red;
+  border: 1px solid variables.$red;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  transition: all 0.3s;
+
+  &:hover {
+    background-color: variables.$red;
+    color: variables.$black;
+  }
+}
+
+.main {
+  padding: 2rem;
+}
+
+.loading,
+.error {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 50vh;
+  font-size: 1.2rem;
+  color: variables.$white;
+}
+
+.error {
+  color: variables.$red;
+}
+
+.chartsSection {
+  margin-top: 2rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 2rem;
+}
+
+.tablesSection {
+  margin-top: 2rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+  gap: 2rem;
+}
+

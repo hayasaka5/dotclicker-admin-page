@@ -1,0 +1,95 @@
+@use 'variables';
+
+.login {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: variables.$black;
+  font-family: variables.$defaultFont;
+}
+
+.container {
+  background-color: rgba(217, 217, 217, 0.1);
+  padding: 3rem 2rem;
+  border-radius: 20px;
+  border: 2px solid variables.$red;
+  width: 100%;
+  max-width: 400px;
+}
+
+.logo {
+  font-family: variables.$coolFont;
+  color: variables.$red;
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+
+  label {
+    color: variables.$white;
+    font-size: 0.9rem;
+  }
+
+  input {
+    padding: 0.75rem;
+    border-radius: 8px;
+    background-color: rgba(217, 217, 217, 0.1);
+    border: 1px solid variables.$white;
+    color: variables.$white;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+
+    &:focus {
+      border-color: variables.$red;
+    }
+
+    &::placeholder {
+      color: rgba(217, 217, 217, 0.5);
+    }
+  }
+}
+
+.error {
+  color: variables.$red;
+  font-size: 0.9rem;
+  text-align: center;
+  padding: 0.5rem;
+  background-color: rgba(205, 53, 53, 0.1);
+  border-radius: 8px;
+}
+
+.button {
+  padding: 0.75rem 2rem;
+  background-color: variables.$red;
+  color: variables.$black;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  font-family: variables.$coolFont;
+  transition: all 0.3s;
+  margin-top: 0.5rem;
+
+  &:hover:not(:disabled) {
+    background-color: variables.$black;
+    color: variables.$red;
+    border: 2px solid variables.$red;
+  }
+
+  &:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+}
+

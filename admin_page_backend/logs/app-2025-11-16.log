@@ -1,0 +1,904 @@
+[2025-11-16T15:19:02.914Z] [INFO] Admin database initialized {"tables":["admins"]}
+[2025-11-16T15:19:02.921Z] [INFO] Admin backend server started on http://localhost:3001
+[2025-11-16T15:19:24.788Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:19:24.813Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:19:24.851Z] [DATABASE] Statistics retrieved from game backend {"totalGames":3,"totalPlayers":5}
+[2025-11-16T15:20:25.774Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:20:25.775Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:20:25.786Z] [DATABASE] Statistics retrieved from game backend {"totalGames":3,"totalPlayers":5}
+[2025-11-16T15:21:15.805Z] [INFO] Default super admin created: admin@dotclicker.com
+[2025-11-16T15:21:15.806Z] [WARN] Default password: admin123 - CHANGE IN PRODUCTION!
+[2025-11-16T15:21:15.807Z] [INFO] Admin database initialized {"tables":["admins"]}
+[2025-11-16T15:21:15.812Z] [INFO] Admin backend server started on http://localhost:3001
+[2025-11-16T15:21:26.776Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:21:26.972Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:21:27.379Z] [DATABASE] Statistics retrieved from game backend {"totalGames":3,"totalPlayers":5}
+[2025-11-16T15:22:27.776Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:22:27.777Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:22:27.924Z] [DATABASE] Statistics retrieved from game backend {"totalGames":3,"totalPlayers":5}
+[2025-11-16T15:23:28.778Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:23:28.780Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:23:28.790Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:24:28.770Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:24:28.833Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:24:28.841Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:25:22.769Z] [INFO] Admin database initialized {"tables":["admins"]}
+[2025-11-16T15:25:22.775Z] [INFO] Admin backend server started on http://localhost:3001
+[2025-11-16T15:25:28.790Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:25:28.959Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:25:28.987Z] [ERROR] Error getting statistics from game backend AggregateError: Error
+    at AxiosError.from (C:\Users\Андрей\Desktop\project dotclicker+admin page\admin_page_backend\node_modules\axios\dist\node\axios.cjs:914:14)
+    at RedirectableRequest.handleRequestError (C:\Users\Андрей\Desktop\project dotclicker+admin page\admin_page_backend\node_modules\axios\dist\node\axios.cjs:3515:25)
+    at RedirectableRequest.emit (node:events:519:28)
+    at eventHandlers.<computed> (C:\Users\Андрей\Desktop\project dotclicker+admin page\admin_page_backend\node_modules\follow-redirects\index.js:49:24)
+    at ClientRequest.emit (node:events:519:28)
+    at emitErrorEvent (node:_http_client:105:11)
+    at Socket.socketErrorListener (node:_http_client:518:5)
+    at Socket.emit (node:events:519:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at Axios.request (C:\Users\Андрей\Desktop\project dotclicker+admin page\admin_page_backend\node_modules\axios\dist\node\axios.cjs:4731:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async C:\Users\Андрей\Desktop\project dotclicker+admin page\admin_page_backend\index.js:176:22
+[2025-11-16T15:25:28.992Z] [API] GET /api/statistics 500 {"error":"Error"}
+[2025-11-16T15:25:48.948Z] [AUTH] Login attempt - invalid password {"email":"admin@dotclicker.com"}
+[2025-11-16T15:25:48.954Z] [API] POST /api/auth/login 401 {"reason":"Invalid password"}
+[2025-11-16T15:25:54.955Z] [AUTH] Login successful {"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:25:55.024Z] [API] POST /api/auth/login 200 {"email":"admin@dotclicker.com"}
+[2025-11-16T15:25:55.087Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:25:55.088Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:25:55.119Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:25:55.129Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:25:55.132Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:25:55.210Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:26:07.300Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:26:07.302Z] [API] GET /api/admins 200 {"userId":1}
+[2025-11-16T15:26:07.303Z] [DATABASE] Admins list retrieved {"count":1}
+[2025-11-16T15:26:07.305Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:26:07.307Z] [API] GET /api/admins 200 {"userId":1}
+[2025-11-16T15:26:07.308Z] [DATABASE] Admins list retrieved {"count":1}
+[2025-11-16T15:26:18.711Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:26:18.712Z] [API] POST /api/admins 400 {"reason":"Admin already exists","email":"admin@dotclicker.com"}
+[2025-11-16T15:26:23.183Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:26:23.268Z] [AUTH] Admin created {"createdBy":1,"newAdminId":2,"email":"admin2@dotclicker.com"}
+[2025-11-16T15:26:23.269Z] [API] POST /api/admins 200 {"createdBy":1,"newAdminId":2}
+[2025-11-16T15:26:23.270Z] [DATABASE] Admin created {"adminId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:26:23.276Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:26:23.277Z] [API] GET /api/admins 200 {"userId":1}
+[2025-11-16T15:26:23.278Z] [DATABASE] Admins list retrieved {"count":2}
+[2025-11-16T15:26:28.778Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:26:28.780Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:26:28.790Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:26:38.619Z] [AUTH] Login successful {"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:26:38.620Z] [API] POST /api/auth/login 200 {"email":"admin2@dotclicker.com"}
+[2025-11-16T15:26:38.636Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:26:38.637Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:26:38.645Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:26:38.647Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:26:38.649Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:26:38.654Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:26:44.915Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:26:44.916Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:26:44.923Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:26:44.925Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:26:44.927Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:26:44.934Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:27:08.653Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:27:08.659Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:27:08.672Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:27:15.774Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:27:15.860Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:27:15.904Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:27:28.781Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:27:28.782Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:27:28.793Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:27:38.645Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:27:38.647Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:27:38.654Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:27:45.765Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:27:45.766Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:27:45.772Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:28:08.642Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:28:08.677Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:28:08.689Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:28:15.762Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:28:15.763Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:28:15.769Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:28:28.772Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:28:28.787Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:28:28.798Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:28:38.638Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:28:38.640Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:28:38.645Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:28:45.765Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:28:45.766Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:28:45.771Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:29:08.647Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:29:08.648Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:29:08.654Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:29:15.771Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:29:15.772Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:29:15.778Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:29:28.777Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:29:28.894Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:29:28.900Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:29:38.645Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:29:38.646Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:29:38.652Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:29:45.766Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:29:45.767Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:29:45.773Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:30:08.641Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:30:08.642Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:30:08.727Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:30:20.762Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:30:20.881Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:30:20.888Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:30:28.773Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:30:28.823Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:30:28.838Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:30:38.650Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:30:38.651Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:30:38.657Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:31:08.636Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:31:08.637Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:31:08.642Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:31:21.773Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:31:21.775Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:31:21.780Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:31:28.773Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:31:28.775Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:31:28.784Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:31:38.646Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:31:38.647Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:31:38.653Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:32:08.637Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:32:08.638Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:32:08.644Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:32:22.770Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:32:22.771Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:32:22.776Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:32:28.773Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:32:28.774Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:32:28.783Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:32:38.640Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:32:38.641Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:32:38.646Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:33:08.644Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:33:08.645Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:33:08.650Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:33:23.766Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:33:23.767Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:33:23.773Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:33:28.781Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:33:28.783Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:33:28.790Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:33:38.650Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:33:38.651Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:33:38.656Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:34:08.646Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:34:08.647Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:34:08.653Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:34:24.766Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:34:24.768Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:34:24.776Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:34:28.774Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:34:28.775Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:34:28.782Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:34:38.637Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:34:38.638Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:34:38.643Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:35:08.638Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:35:08.639Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:35:08.644Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:35:25.761Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:35:25.762Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:35:25.768Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:35:28.777Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:35:28.778Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:35:28.785Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:35:38.644Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:35:38.645Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:35:38.651Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:36:08.637Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:36:08.638Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:36:08.645Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:36:26.769Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:36:26.771Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:36:26.778Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:36:28.781Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:36:28.783Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:36:28.790Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:36:38.637Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:36:38.638Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:36:38.644Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:37:08.644Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:37:08.646Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:37:08.652Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:37:27.771Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:37:27.772Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:37:27.780Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:37:28.775Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:37:28.776Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:37:28.785Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:37:38.636Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:37:38.637Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:37:38.644Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:38:08.646Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:38:08.647Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:38:08.653Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:38:28.774Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:38:28.775Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:38:28.779Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:38:28.780Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:38:28.789Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:38:28.794Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:38:38.646Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:38:38.648Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:38:38.656Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:39:08.642Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:39:08.643Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:39:08.649Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:39:28.773Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:39:28.775Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:39:28.778Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:39:28.780Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:39:28.790Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:39:28.795Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:39:38.644Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:39:38.645Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:39:38.651Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:40:08.647Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:40:08.648Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:40:08.653Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:40:28.777Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:40:28.778Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:40:28.781Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:40:28.783Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:40:28.792Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:40:28.796Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:40:38.636Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:40:38.637Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:40:38.643Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:41:08.642Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:41:08.643Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:41:08.649Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:41:28.771Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:41:28.772Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:41:28.775Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:41:28.776Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:41:28.787Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:41:28.792Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:41:38.637Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:41:38.638Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:41:38.643Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:42:08.641Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:42:08.642Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:42:08.647Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:42:28.772Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:42:28.774Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:42:28.777Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:42:28.778Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:42:28.786Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:42:28.789Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:42:38.635Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:42:38.636Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:42:38.645Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:43:08.644Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:43:08.645Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:43:08.650Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:43:28.777Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:43:28.778Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:43:28.782Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:43:28.783Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:43:28.794Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:43:28.800Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:43:38.649Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:43:38.650Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:43:38.656Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:44:08.645Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:44:08.646Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:44:08.652Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:44:28.768Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:44:28.770Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:44:28.778Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:44:28.780Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:44:28.782Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:44:28.790Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:44:38.645Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:44:38.647Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:44:38.656Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:45:08.645Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:45:08.646Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:45:08.652Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:45:28.777Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:45:28.779Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:45:28.782Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:45:28.784Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:45:28.793Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:45:28.799Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:45:38.643Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:45:38.644Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:45:38.650Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:46:08.647Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:46:08.648Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:46:08.653Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:46:28.770Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:46:28.772Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:46:28.775Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:46:28.776Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:46:28.784Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:46:28.790Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:46:38.649Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:46:38.650Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:46:38.656Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:47:08.640Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:47:08.641Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:47:08.647Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:47:28.775Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:47:28.777Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:47:28.780Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:47:28.781Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:47:28.788Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:47:28.793Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:47:38.640Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:47:38.641Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:47:38.646Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:48:08.643Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:48:08.644Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:48:08.649Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:48:28.775Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:48:28.776Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:48:28.779Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:48:28.781Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:48:28.788Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:48:28.792Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:48:38.646Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:48:38.647Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:48:38.653Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:49:08.641Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:49:08.642Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:49:08.648Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:49:28.770Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:49:28.772Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:49:28.774Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:49:28.776Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:49:28.784Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:49:28.789Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:49:38.637Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:49:38.639Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:49:38.645Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:50:08.638Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:50:08.639Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:50:08.645Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:50:28.778Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:50:28.780Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:50:28.783Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:50:28.785Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:50:28.794Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:50:28.799Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:50:38.643Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:50:38.644Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:50:38.650Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:51:08.644Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:51:08.645Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:51:08.651Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:51:28.784Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:51:28.786Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:51:28.789Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:51:28.790Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:51:28.798Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:51:28.802Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:51:38.647Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:51:38.648Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:51:38.654Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:52:08.639Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:52:08.640Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:52:08.645Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:52:28.774Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:52:28.775Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:52:28.778Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:52:28.780Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:52:28.789Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:52:28.795Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:52:38.642Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:52:38.643Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:52:38.649Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:53:08.639Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:53:08.641Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:53:08.646Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:53:28.778Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:53:28.780Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:53:28.782Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:53:28.784Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:53:28.791Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:53:28.797Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:53:38.644Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:53:38.645Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:53:38.650Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:54:08.644Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:54:08.645Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:54:08.652Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:54:28.781Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:54:28.783Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:54:28.786Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:54:28.788Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:54:28.795Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:54:28.799Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:54:38.643Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:54:38.644Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:54:38.649Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:55:08.646Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:55:08.647Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:55:08.653Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:55:28.772Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:55:28.774Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:55:28.776Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:55:28.778Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:55:28.787Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:55:28.792Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:55:38.646Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:55:38.647Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:55:38.653Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:56:08.647Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:56:08.648Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:56:08.654Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:56:28.783Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:56:28.785Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:56:28.788Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:56:28.790Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:56:28.799Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:56:28.803Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:56:38.647Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:56:38.648Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:56:38.654Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:57:08.645Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:57:08.646Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:57:08.652Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:57:28.780Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:57:28.781Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:57:28.784Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:57:28.786Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:57:28.794Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:57:28.800Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:57:38.646Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:57:38.647Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:57:38.652Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:58:08.639Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:58:08.640Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:58:08.645Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:58:28.765Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:58:28.766Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:58:28.768Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:58:28.769Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:58:28.779Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:58:28.786Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:58:38.646Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:58:38.647Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:58:38.653Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:59:08.645Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:59:08.646Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:59:08.651Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:59:28.778Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:59:28.780Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:59:28.783Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T15:59:28.785Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T15:59:28.794Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:59:28.800Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T15:59:38.651Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T15:59:38.652Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T15:59:38.658Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:00:08.635Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:00:08.636Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:00:08.642Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:00:28.783Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:00:28.785Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:00:28.788Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:00:28.790Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:00:28.798Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:00:28.802Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:00:38.647Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:00:38.648Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:00:38.653Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:00:43.514Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:00:43.516Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:00:43.522Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:00:44.925Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:00:44.926Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:00:44.931Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:01:08.649Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:01:08.651Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:01:08.656Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:01:15.771Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:01:15.772Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:01:15.777Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:01:28.779Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:01:28.780Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:01:28.787Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:01:38.642Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:01:38.643Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:01:38.648Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:01:45.771Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:01:45.772Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:01:45.778Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:02:08.636Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:02:08.637Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:02:08.642Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:02:28.775Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:02:28.777Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:02:28.780Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:02:28.781Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:02:28.790Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:02:28.794Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:02:38.639Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:02:38.640Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:02:38.645Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:03:08.637Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:03:08.639Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:03:08.644Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:03:28.781Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:03:28.783Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:03:28.785Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:03:28.786Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:03:28.795Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:03:28.800Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:03:38.649Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:03:38.650Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:03:38.657Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:04:08.643Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:04:08.644Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:04:08.649Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:04:28.776Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:04:28.778Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:04:28.780Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:04:28.782Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:04:28.794Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:04:28.797Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:04:38.640Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:04:38.641Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:04:38.646Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:05:08.647Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:05:08.648Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:05:08.654Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:05:28.769Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:05:28.770Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:05:28.773Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:05:28.774Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:05:28.783Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:05:28.787Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:05:38.636Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:05:38.637Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:05:38.643Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:06:08.639Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:06:08.640Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:06:08.646Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:06:28.771Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:06:28.772Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:06:28.775Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:06:28.776Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:06:28.784Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:06:28.789Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:06:38.635Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:06:38.636Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:06:38.642Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:07:08.635Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:07:08.636Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:07:08.642Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:07:28.770Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:07:28.772Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:07:28.776Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:07:28.777Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:07:28.786Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:07:28.792Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:07:38.638Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:07:38.639Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:07:38.648Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:08:08.643Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:08:08.644Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:08:08.649Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:08:28.770Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:08:28.772Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:08:28.775Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:08:28.776Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:08:28.785Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:08:28.789Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:08:38.643Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:08:38.644Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:08:38.649Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:09:08.636Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:09:08.637Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:09:08.642Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:09:28.771Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:09:28.772Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:09:28.775Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:09:28.776Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:09:28.785Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:09:28.791Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:09:38.643Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:09:38.644Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:09:38.649Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:10:08.642Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:10:08.644Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:10:08.652Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:10:28.775Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:10:28.776Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:10:28.778Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:10:28.780Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:10:28.788Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:10:28.792Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:10:38.637Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:10:38.638Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:10:38.644Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:11:08.640Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:11:08.641Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:11:08.646Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:11:28.772Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:11:28.774Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:11:28.783Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:11:28.800Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:11:28.802Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:11:28.810Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:11:38.646Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:11:38.647Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:11:38.652Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:12:08.639Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:12:08.640Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:12:08.645Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:12:28.771Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:12:28.772Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:12:28.774Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:12:28.776Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:12:28.784Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:12:28.787Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:12:38.643Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:12:38.644Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:12:38.649Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:13:08.649Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:13:08.650Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:13:08.656Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:13:28.773Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:13:28.775Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:13:28.782Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:13:28.783Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:13:28.786Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:13:28.796Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:13:38.644Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:13:38.645Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:13:38.650Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:14:08.641Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:14:08.642Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:14:08.648Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:14:28.783Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:14:28.785Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:14:28.788Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:14:28.789Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:14:28.799Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:14:28.803Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:14:38.639Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:14:38.641Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:14:38.646Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:15:08.646Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:15:08.647Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:15:08.652Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:15:28.784Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:15:28.786Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:15:28.788Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:15:28.790Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:15:28.801Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:15:28.805Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:15:38.638Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:15:38.639Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:15:38.645Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:16:08.648Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:16:08.650Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:16:08.656Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:16:28.772Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:16:28.774Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:16:28.776Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:16:28.778Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:16:28.787Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:16:28.792Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:16:38.641Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:16:38.642Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:16:38.647Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:17:08.645Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:17:08.646Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:17:08.652Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:17:28.773Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:17:28.775Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:17:28.778Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:17:28.780Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:17:28.789Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:17:28.794Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:17:38.644Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:17:38.645Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:17:38.651Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:18:08.644Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:18:08.645Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:18:08.650Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:18:28.776Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:18:28.778Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:18:28.781Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:18:28.879Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:18:28.939Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:18:29.041Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:18:38.643Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:18:38.656Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:18:38.662Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:19:08.642Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:19:08.643Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:19:08.648Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:19:28.770Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:19:28.865Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:19:28.872Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:19:28.874Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:19:28.876Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:19:28.885Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:19:38.645Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:19:38.646Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:19:38.651Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:20:08.648Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:20:08.649Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:20:08.662Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:20:28.783Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:20:28.878Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:20:28.880Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:20:28.881Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:20:28.887Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:20:28.929Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:20:38.646Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:20:38.647Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:20:38.653Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:21:08.643Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:21:08.645Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:21:08.670Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:21:28.775Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:21:28.867Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:21:28.873Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:21:28.874Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:21:28.962Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:21:28.965Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:21:38.643Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:21:38.644Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:21:38.650Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:22:08.649Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:22:08.657Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:22:08.703Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:22:28.773Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:22:28.957Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:22:28.959Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:22:28.960Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:22:28.965Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:22:28.968Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:22:38.636Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:22:38.637Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:22:38.642Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:23:08.639Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:23:08.696Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:23:08.701Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:23:28.783Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:23:28.785Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:23:28.791Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:23:28.793Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:23:28.796Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:23:28.805Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:23:38.637Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:23:38.638Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:23:38.643Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:24:08.641Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:24:08.642Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:24:08.648Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:24:28.784Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:24:28.838Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:24:28.841Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:24:28.842Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:24:28.850Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:24:28.854Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:24:38.647Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:24:38.648Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:24:38.654Z] [DATABASE] Statistics retrieved from game backend {"totalGames":4,"totalPlayers":5}
+[2025-11-16T16:25:08.641Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:25:08.642Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:25:08.649Z] [DATABASE] Statistics retrieved from game backend {"totalGames":5,"totalPlayers":5}
+[2025-11-16T16:25:28.777Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:25:28.779Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:25:28.877Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:25:28.878Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:25:28.885Z] [DATABASE] Statistics retrieved from game backend {"totalGames":5,"totalPlayers":5}
+[2025-11-16T16:25:28.891Z] [DATABASE] Statistics retrieved from game backend {"totalGames":5,"totalPlayers":5}
+[2025-11-16T16:25:38.768Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:25:38.957Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:25:38.963Z] [DATABASE] Statistics retrieved from game backend {"totalGames":5,"totalPlayers":5}
+[2025-11-16T16:26:08.761Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:26:08.769Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:26:08.775Z] [DATABASE] Statistics retrieved from game backend {"totalGames":5,"totalPlayers":5}
+[2025-11-16T16:26:28.764Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:26:28.765Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:26:28.767Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:26:28.768Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:26:28.776Z] [DATABASE] Statistics retrieved from game backend {"totalGames":5,"totalPlayers":7}
+[2025-11-16T16:26:28.780Z] [DATABASE] Statistics retrieved from game backend {"totalGames":5,"totalPlayers":7}
+[2025-11-16T16:26:56.149Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:26:56.152Z] [API] GET /api/auth/verify 200 {"userId":2}
+[2025-11-16T16:26:56.154Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:26:56.156Z] [API] GET /api/auth/verify 200 {"userId":2}
+[2025-11-16T16:26:56.169Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:26:56.170Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:26:56.177Z] [DATABASE] Statistics retrieved from game backend {"totalGames":5,"totalPlayers":7}
+[2025-11-16T16:26:56.179Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:26:56.180Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:26:56.187Z] [DATABASE] Statistics retrieved from game backend {"totalGames":5,"totalPlayers":7}
+[2025-11-16T16:27:09.763Z] [AUTH] Token verified {"userId":2,"email":"admin2@dotclicker.com","role":"admin"}
+[2025-11-16T16:27:09.764Z] [API] GET /api/statistics 200 {"userId":2}
+[2025-11-16T16:27:09.947Z] [DATABASE] Statistics retrieved from game backend {"totalGames":5,"totalPlayers":7}
+[2025-11-16T16:27:16.016Z] [AUTH] Login successful {"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:27:16.018Z] [API] POST /api/auth/login 200 {"email":"admin@dotclicker.com"}
+[2025-11-16T16:27:16.031Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:27:16.032Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:27:16.126Z] [DATABASE] Statistics retrieved from game backend {"totalGames":5,"totalPlayers":7}
+[2025-11-16T16:27:16.129Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:27:16.130Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:27:16.135Z] [DATABASE] Statistics retrieved from game backend {"totalGames":5,"totalPlayers":7}
+[2025-11-16T16:27:17.986Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:27:18.075Z] [API] GET /api/admins 200 {"userId":1}
+[2025-11-16T16:27:18.075Z] [DATABASE] Admins list retrieved {"count":2}
+[2025-11-16T16:27:18.077Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:27:18.078Z] [API] GET /api/admins 200 {"userId":1}
+[2025-11-16T16:27:18.079Z] [DATABASE] Admins list retrieved {"count":2}
+[2025-11-16T16:27:28.782Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:27:28.783Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:27:28.792Z] [DATABASE] Statistics retrieved from game backend {"totalGames":5,"totalPlayers":7}
+[2025-11-16T16:28:10.764Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:28:10.765Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:28:10.773Z] [DATABASE] Statistics retrieved from game backend {"totalGames":5,"totalPlayers":7}
+[2025-11-16T16:28:28.778Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:28:28.870Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:28:28.876Z] [DATABASE] Statistics retrieved from game backend {"totalGames":5,"totalPlayers":7}
+[2025-11-16T16:29:11.763Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:29:11.764Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:29:11.769Z] [DATABASE] Statistics retrieved from game backend {"totalGames":5,"totalPlayers":7}
+[2025-11-16T16:29:28.765Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:29:28.766Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:29:28.773Z] [DATABASE] Statistics retrieved from game backend {"totalGames":5,"totalPlayers":7}
+[2025-11-16T16:30:12.766Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:30:12.767Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:30:12.773Z] [DATABASE] Statistics retrieved from game backend {"totalGames":5,"totalPlayers":7}
+[2025-11-16T16:30:28.774Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:30:28.775Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:30:28.785Z] [DATABASE] Statistics retrieved from game backend {"totalGames":5,"totalPlayers":7}
+[2025-11-16T16:31:13.771Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:31:13.772Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:31:13.778Z] [DATABASE] Statistics retrieved from game backend {"totalGames":5,"totalPlayers":7}
+[2025-11-16T16:31:28.778Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:31:28.780Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:31:28.788Z] [DATABASE] Statistics retrieved from game backend {"totalGames":5,"totalPlayers":7}
+[2025-11-16T16:32:14.768Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:32:14.769Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:32:14.775Z] [DATABASE] Statistics retrieved from game backend {"totalGames":5,"totalPlayers":7}
+[2025-11-16T16:32:28.776Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:32:28.828Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:32:28.834Z] [DATABASE] Statistics retrieved from game backend {"totalGames":5,"totalPlayers":7}
+[2025-11-16T16:33:15.773Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:33:15.807Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:33:15.815Z] [DATABASE] Statistics retrieved from game backend {"totalGames":5,"totalPlayers":7}
+[2025-11-16T16:33:28.774Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:33:28.788Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:33:28.851Z] [DATABASE] Statistics retrieved from game backend {"totalGames":5,"totalPlayers":7}
+[2025-11-16T16:34:16.767Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:34:16.768Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:34:16.843Z] [DATABASE] Statistics retrieved from game backend {"totalGames":5,"totalPlayers":7}
+[2025-11-16T16:34:28.769Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:34:28.771Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:34:28.780Z] [DATABASE] Statistics retrieved from game backend {"totalGames":5,"totalPlayers":7}
+[2025-11-16T16:35:17.765Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:35:17.767Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:35:17.775Z] [DATABASE] Statistics retrieved from game backend {"totalGames":5,"totalPlayers":7}
+[2025-11-16T16:35:28.778Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:35:28.780Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:35:28.789Z] [DATABASE] Statistics retrieved from game backend {"totalGames":5,"totalPlayers":7}
+[2025-11-16T16:36:18.762Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:36:18.763Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:36:18.769Z] [DATABASE] Statistics retrieved from game backend {"totalGames":5,"totalPlayers":7}
+[2025-11-16T16:36:28.771Z] [AUTH] Token verified {"userId":1,"email":"admin@dotclicker.com","role":"super_admin"}
+[2025-11-16T16:36:28.773Z] [API] GET /api/statistics 200 {"userId":1}
+[2025-11-16T16:36:28.782Z] [DATABASE] Statistics retrieved from game backend {"totalGames":5,"totalPlayers":7}
